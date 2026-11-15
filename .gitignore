@@ -1,0 +1,81 @@
+# ============================================================
+# Tumor Studio — .gitignore
+# AI-Based 3D Brain Tumor Reconstruction and Segmentation
+# ============================================================
+
+# ── Virtual Environment ──────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Python Cache & Build Artifacts ───────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+*.pyo
+
+# ── Datasets (STRICTLY EXCLUDED) ────────────────────────────
+# BraTS and all medical imaging data must NEVER be committed.
+data/raw/*
+data/processed/*
+data/outputs/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/outputs/.gitkeep
+
+# ── Medical Imaging File Formats ─────────────────────────────
+*.nii
+*.nii.gz
+*.dcm
+*.mha
+*.mhd
+*.h5
+*.hdf5
+*.nrrd
+
+# ── 3D Mesh Outputs ─────────────────────────────────────────
+*.obj
+*.gltf
+*.glb
+*.stl
+*.ply
+*.vtk
+
+# ── Model Weights & Checkpoints (EXCLUDED) ───────────────────
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+*.pt
+*.pth
+*.onnx
+models/**/*.bin
+*.safetensors
+
+# ── Frontend — Node.js ───────────────────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+.npm
+
+# ── Jupyter / Colab Checkpoints ──────────────────────────────
+.ipynb_checkpoints/
+
+# ── IDE & OS ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

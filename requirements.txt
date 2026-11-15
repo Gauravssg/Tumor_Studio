@@ -1,0 +1,21 @@
+# =============================================================
+# Tumor Studio — Python Dependencies
+# AI-Based 3D Brain Tumor Reconstruction and Segmentation
+# =============================================================
+# Versions pinned to match the verified .venv environment.
+#
+# IMPORTANT — PyTorch (CPU) must be installed separately first:
+#   python -m pip install torch==2.15.0+cpu --index-url https://download.pytorch.org/whl/cpu
+#
+# Then install the remaining dependencies:
+#   pip install -r requirements.txt
+# =============================================================
+
+# torch==2.15.0+cpu  # <-- Install separately using the command above.
+monai==1.6.1
+numpy==2.5.4
+nibabel==5.5.0
+SimpleITK==2.5.7
+matplotlib==3.11.2
+scikit-image==0.26.0
+scipy==1.18.1
