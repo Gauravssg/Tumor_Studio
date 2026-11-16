@@ -79,3 +79,7 @@ frontend/.env.*.local
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Allow only the frontend demo tumor meshes
+!frontend/public/models/
+!frontend/public/models/*.obj
